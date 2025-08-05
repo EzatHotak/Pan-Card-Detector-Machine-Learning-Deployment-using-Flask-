@@ -48,29 +48,11 @@ This project aims to **detect tampering of PAN (Permanent Account Number) cards*
    cd pan-card-tampering-detector
    ```
 
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. Run the app or script:
-   ```bash
-   python src/tamper_detection.py
-   ```
-
-## 📊 Model Training (Optional)
-
-If you'd like to train the model yourself:
-
-```bash
-python src/train_model.py
-```
-
 Ensure you have your dataset organized properly inside the `dataset/` directory.
 
 ## 👨‍💼 Contributors
 
-- [Your Name](https://github.com/yourusername)
+- [Your Name](https://github.com/EzatHotak)
 
 ## 📄 License
 
